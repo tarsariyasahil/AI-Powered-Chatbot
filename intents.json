@@ -1,0 +1,88 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "howdy", "what's up", "greetings", "sup"],
+      "responses": ["Hello! Welcome to our support. How can I help you today?", "Hi there! I'm here to assist you. What can I do for you?", "Hey! Great to see you. How may I assist you?", "Greetings! I'm your virtual assistant. How can I help?"],
+      "context": ""
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "take care", "good night", "farewell", "quit", "exit", "see ya"],
+      "responses": ["Goodbye! Have a wonderful day!", "Take care! Feel free to come back anytime.", "Bye! It was nice chatting with you.", "Farewell! Don't hesitate to reach out if you need help again."],
+      "context": ""
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "appreciate", "thankful", "grateful", "much appreciated", "ty", "thx"],
+      "responses": ["You're welcome! Happy to help!", "Glad I could assist you!", "Anytime! That's what I'm here for.", "No problem at all! Let me know if you need anything else."],
+      "context": ""
+    },
+    {
+      "tag": "business_hours",
+      "patterns": ["what are your hours", "when are you open", "business hours", "working hours", "opening time", "closing time", "when do you close", "when do you open", "hours of operation", "schedule"],
+      "responses": ["Our business hours are Monday to Friday, 9:00 AM to 6:00 PM IST.", "We're open Monday through Friday from 9 AM to 6 PM IST. Saturday 10 AM to 2 PM.", "Our operating hours: Mon-Fri 9AM-6PM IST, Sat 10AM-2PM IST. Closed on Sundays."],
+      "context": ""
+    },
+    {
+      "tag": "contact_info",
+      "patterns": ["how to contact", "contact info", "phone number", "email address", "reach you", "customer service number", "support number", "call you", "contact details"],
+      "responses": ["You can reach us at support@example.com or call us at +91-123-456-7890 during business hours.", "Contact us: Email - support@example.com, Phone - +91-123-456-7890. We're also on social media!", "For support, email support@example.com or call +91-123-456-7890. Live chat is available during business hours."],
+      "context": ""
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["shipping", "delivery", "how long to deliver", "delivery time", "shipping cost", "free shipping", "track order", "where is my order", "shipping policy"],
+      "responses": ["Standard shipping takes 5-7 business days. Express shipping is 2-3 business days. Free shipping on orders above ₹999!", "Delivery times: Standard (5-7 days), Express (2-3 days). Track your order using the tracking link sent to your email.", "We offer Standard (5-7 days) and Express (2-3 days) shipping. Orders over ₹999 qualify for free standard shipping!"],
+      "context": ""
+    },
+    {
+      "tag": "returns",
+      "patterns": ["return policy", "refund", "how to return", "exchange", "money back", "return item", "cancel order", "cancellation"],
+      "responses": ["Our return policy allows returns within 30 days of purchase. Items must be unused and in original packaging.", "You can return items within 30 days for a full refund. Please visit our Returns page or contact support for assistance.", "We accept returns within 30 days. Refunds are processed within 5-7 business days after we receive the item."],
+      "context": ""
+    },
+    {
+      "tag": "payment",
+      "patterns": ["payment methods", "how to pay", "credit card", "debit card", "upi", "net banking", "accepted payments", "cash on delivery", "cod", "emi"],
+      "responses": ["We accept Credit/Debit Cards, UPI, Net Banking, Wallets, and Cash on Delivery (COD). EMI options are also available on select items.", "Payment options: Cards (Visa, MasterCard, RuPay), UPI, Net Banking, Popular Wallets, and COD. EMI available for orders above ₹3000.", "We support multiple payment methods: Cards, UPI, Net Banking, Wallets, COD, and EMI on qualifying purchases."],
+      "context": ""
+    },
+    {
+      "tag": "account",
+      "patterns": ["create account", "sign up", "register", "login", "sign in", "forgot password", "reset password", "account help", "my account"],
+      "responses": ["To create an account, click 'Sign Up' on our homepage. You'll need your email and a password. It's quick and free!", "You can sign up from our homepage. If you forgot your password, click 'Forgot Password' on the login page to reset it.", "Account creation is easy - just click 'Sign Up'! For login issues, use the 'Forgot Password' link or contact our support team."],
+      "context": ""
+    },
+    {
+      "tag": "products",
+      "patterns": ["what products", "product catalog", "available products", "best sellers", "new arrivals", "popular items", "product range", "what do you sell"],
+      "responses": ["We offer a wide range of products across categories. Check our homepage for the latest collections and best sellers!", "Our product catalog includes electronics, fashion, home & kitchen, and more. Visit our website to browse all categories.", "Explore our diverse product range on the website! We regularly update with new arrivals and special deals."],
+      "context": ""
+    },
+    {
+      "tag": "discount",
+      "patterns": ["discount", "coupon", "promo code", "offer", "sale", "deal", "special offer", "clearance", "promotion", "voucher"],
+      "responses": ["Check our Offers page for the latest deals and promo codes! Sign up for our newsletter to get exclusive discounts.", "We regularly run promotions! Visit our Offers page or subscribe to our newsletter for the latest discount codes.", "Current deals are listed on our Offers page. Use code WELCOME10 for 10% off your first order!"],
+      "context": ""
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "support", "assistance", "i need help", "can you help", "what can you do", "how does this work", "what do you do", "features"],
+      "responses": ["I can help you with business hours, contact info, shipping, returns, payments, account issues, and more! Just ask away.", "I'm here to assist with FAQs about our services. You can ask about hours, shipping, returns, payments, or any other queries!", "I can answer questions about our products, policies, and services. Feel free to ask anything!"],
+      "context": ""
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": ["who are you", "what are you", "your name", "are you a bot", "are you human", "are you real", "what is your name", "tell me about yourself"],
+      "responses": ["I'm an AI-powered chatbot built to assist you with your queries. I'm here to make your experience smoother!", "I'm your virtual assistant! I use NLP to understand your questions and provide helpful responses.", "I'm an AI chatbot designed to help with customer support. Think of me as your 24/7 support companion!"],
+      "context": ""
+    },
+    {
+      "tag": "creator",
+      "patterns": ["who made you", "who created you", "who developed you", "who built you", "your creator", "your developer", "who is your developer"],
+      "responses": ["I was developed by Tarsariya Sahil Devshibhai (Sahil_1*) as part of a Python Developer Internship project.", "My creator is Tarsariya Sahil Devshibhai (Sahil_1*). You can find more of his work at github.com/tarsariyasahil", "I was built by Sahil_1* (Tarsariya Sahil Devshibhai) during his Python developer internship. Email: sahiltarsariya1@gmail.com"],
+      "context": ""
+    }
+  ]
+}
